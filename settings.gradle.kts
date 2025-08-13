@@ -20,5 +20,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AStream"
-include(":app")
- 
+
+include(":app",":server")
